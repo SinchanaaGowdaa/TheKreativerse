@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<meta name="HandheldFriendly" content="True">
+	<meta name="apple-mobile-web-app-status-bar-style" content="black">
+	<meta name="description" content="The Kreativerse | Where Stories Grow Into Brands">
+	<meta name="keywords" content="branding, filmmaking, digital storytelling, creative agency, video production">
+	<meta name="author" content="The Kreativerse">
+	<title>The Kreativerse | Where Stories Grow Into Brands</title>
+	<link rel="icon" href="images/favicon.ico" type="image/x-icon">
+	<link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+	<!-- include Font Awesome for icons -->
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+	<!-- include the site stylesheet -->
+	<link href="https://fonts.googleapis.com/css?family=Ubuntu:300,400,500,700" rel="stylesheet"> 
+	<!-- include the site stylesheet -->
+	<link rel="stylesheet" href="css/bootstrap.css">
+	<!-- include the site stylesheet -->
+	<link rel="stylesheet" href="css/slick.css">
+	<!-- include the site stylesheet -->
+	<link rel="stylesheet" href="css/animate.css">
+	<!-- include the site stylesheet -->
+	<link rel="stylesheet" href="css/icon-fonts.css">
+	<!-- include the site stylesheet -->
+	<link rel="stylesheet" href="style.css">
+	<!-- include the site stylesheet -->
+	<link rel="stylesheet" href="css/colors.css">
+	<!-- include the site stylesheet -->
+	<link rel="stylesheet" href="css/responsive.css">
+	<style>
+		.client-list {
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			gap: 20px;
+			padding: 20px 0;
+			list-style: none;
+		}
+		.client-list li {
+			text-align: center;
+		}
+		.client-list img {
+			max-height: 100px;
+			max-width: 200px;
+			height: auto;
+			width: auto;
+			object-fit: contain;
+		}
+		.logo img {
+			height: 500px;
+			width: auto;
+			margin: 1px;
+			padding: 0;
+			display: block;
+		}
+		.caption {
+			text-align: center;
+			padding: 20px;
+		}
+		.service-item {
+			display: flex;
+			align-items: center;
+			text-align: left;
+		}
+		.service-item .icon {
+			margin-right: 15px;
+		}
+		.portfolio-item {
+			position: relative;
+			overflow: hidden;
+			cursor: pointer;
+		}
+		.portfolio-item .over {
+			position: absolute;
+			bottom: 0;
+			left: 0;
+			right: 0;
+			background: rgba(0,0,0,0.7);
+			color: white;
+			padding: 15px;
+			transform: translateY(100%);
+			transition: transform 0.3s ease;
+		}
+		.portfolio-item:hover .over {
+			transform: translateY(0);
+		}
+		.youtube-icon {
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			transform: translate(-50%, -50%);
+			color: #ff0000;
+			font-size: 50px;
+			opacity: 0;
+			transition: opacity 0.3s ease;
+			z-index: 2;
+		}
+		.portfolio-item:hover .youtube-icon {
+			opacity: 0.8;
+		}
+		.portfolio-item:hover img {
+			opacity: 0.8;
+			transform: scale(1.05);
+			transition: all 0.3s ease;
+		}
+		.portfolio-item a {
+			color: #fff;
+			text-decoration: none;
+		}
+		.portfolio-item a:hover {
+			color: #ff0000;
+		}
+		/* Center the team cards */
+		.team-sec .col-xs-12 { 
+			text-align: center; 
+		}
+		.team-sec .team-col { 
+			display: inline-block; 
+			float: none !important; 
+			margin: 0 15px 30px; 
+			vertical-align: top; 
+		}
+		.team-sec .team-col img { 
+			max-width: 265px; 
+			width: 100%; 
+			height: auto; 
+		}
+		/* team captions under images */
+		.team-caption { margin-top: 10px; }
+		.team-caption .title { display: block; font-size: 18px; color: #333; }
+		.team-caption .skill { display: block; font-size: 14px; color: #777; }
+	</style>
+</head>
+<body>
+	<!-- Page Loader -->
+	<div id="pre-loader" class="loader-container">
+		<div class="loader">
+			<div></div>
+			<div></div>
+		</div>
+	</div>
+	<!-- main container of all the page elements -->
+	 
+	<div id="wrapper">
+		<!-- header of the page -->
+		<header id="header">
+			<div class="container">
+				<div class="row">
+					<div class="col-xs-12">
+						<!-- main logo of the page -->
+						<div class="logo">
+  <a href="#" style="display:flex; align-items:center; text-decoration:none; gap:0px;">
+    <img src="images/logo.png" alt="The Kreativerse" 
+		 style="height: 500px; width:auto; margin: 1px; padding:0; display:block;">
+    <span style="font-size:1.5rem; font-weight:800; color:#fff; letter-spacing:1px; line-height:1; vertical-align:middle;">
+      <span style="font-size: 20px;">THE KREATIVERSE</span>
+    </span>
+  </a>
+</div>
+						<!-- main logo of the page end -->
+						<!-- nav of the page -->
+						<nav class="navbar navbar-default">
+							<div class="navbar-header">
+								<button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+									<span class="sr-only">Toggle navigation</span>
+									<span class="icon-bar"></span>
+									<span class="icon-bar"></span>
+									<span class="icon-bar"></span>
+								</button>
+							<div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+								<ul class="nav navbar-nav navbar-right">
+									<li><a class="smooth" href="#wrapper">Home</a></li>
+									<li><a class="smooth" href="#about">ABOUT</a></li>
+									<li><a class="smooth" href="#service">SERVICES</a></li>
+									<li><a class="smooth" href="#process">PROCESS</a></li>
+									<li><a class="smooth" href="#team">TEAM</a></li>
+									<li><a class="smooth" href="#client">CLIENTS</a></li>
+									<li><a class="smooth" href="#contact">CONTACT</a></li>
+									<li><a class="smooth" href="#contact">CONTACT</a></li>
+								</ul>
+							</div>
+						</nav>
+						<!-- nav of the page end -->
+					</div>
+				</div>
+			</div>
+		</header>
+		<!-- header of the page end -->
+		<!-- main of the page -->
+		<main id="main" role="main">
+			<!-- banner of the page -->
+			<section class="banner">
+				<!-- main slider of the page -->
+				<ul class="list-unstyled main-slider">
+					<li class="text-center" style="background-image: url('http://placehold.it/1920x1080');">
+						<div class="caption">
+							<h1>The Kreativerse</h1>
+							<span class="title">Where Stories Grow Into Brands</span>
+							<p class="sub-text">We are storytellers, filmmakers, and digital natives—crafting brands not just with strategy, but with soul.</p>
+							<div class="btn-holder">
+								<a href="#contact" class="btn btn2">Let's Talk Projects</a>
+							</div>
+						</div>
+					</li>
+					<li class="text-center" style="background-image: url('http://placehold.it/1920x1080');">
+						<div class="caption">
+							<h1>Brand Storytelling</h1>
+							<span class="title">Cinematic Artistry Meets Digital Strategy</span>
+							<div class="btn-holder">
+								<a href="#service" class="btn btn2">Our Services</a>
+							</div>
+						</div>
+					</li>
+					<li class="text-center no-bg">
+						<video id="heroClip" class="hero-video" src="images/Bts Vistas.mp4" muted playsinline autoplay preload="auto"></video>
+						<div class="caption">
+							<h1>Creative Production</h1>
+							<span class="title">From Concept to Final Cut</span>
+							<div class="btn-holder">
+								<a href="#portfolio" class="btn btn2">View Our Work</a>
+							</div>
+						</div>
+					</li>
+				</ul>
+				<!-- main slider of the page end -->
+				<a href="#about" class="smooth next-section"><i class="divider"></i></a>
+			</section>
+			<!-- banner of the page end -->
+			<!-- about us of the page -->
+			<section id="about" class="about-sec">
+				<div class="container">
+					<div class="row">
+						<header class="col-xs-12 text-center main-header wow fadeInUp" data-wow-delay="0.6s">
+							<h2>Who We Are</h2>
+							<p>At The Kreativerse, we blend cinematic artistry, branding expertise, and digital storytelling to create experiences that connect deeply with audiences. We don't just make content—we build brand universes.</p>
+						</header>
+					</div>
+					<div class="row">
+						<div class="col-xs-12">
+							<!-- service list of the page -->
+							<ul class="list-unstyled service-list">
+								<li class="wow fadeInUp" data-wow-delay="0.6s">
+									<div class="service-item">
+										<span class="icon"><i class="fas fa-book"></i></span>
+										<div class="txt-wrap">
+											<h3>STORYTELLING</h3>
+											<p>We craft compelling narratives that resonate with your audience and communicate your brand's essence.</p>
+										</div>
+									</div>
+								</li>
+								<li class="wow fadeInUp" data-wow-delay="0.9s">
+									<div class="service-item">
+										<span class="icon"><i class="fas fa-video"></i></span>
+										<div class="txt-wrap">
+											<h3>FILMMAKING</h3>
+											<p>From concept to final cut, we create visually stunning films that captivate and inspire.</p>
+										</div>
+									</div>
+								</li>
+								<li class="wow fadeInUp" data-wow-delay="0.12s">
+									<div class="service-item">
+										<span class="icon"><i class="fas fa-laptop"></i></span>
+										<div class="txt-wrap">
+											<h3>DIGITAL STRATEGY</h3>
+											<p>We combine creative vision with data-driven insights to maximize your brand's digital impact.</p>
+										</div>
+									</div>
+								</li>
+							</ul>
+							<!-- service list of the page end -->
+						</div>
+					</div>
+				</div>
+			</section>
+			<!-- about us of the page end -->
+			<!-- Project Rating of the page -->
+			<section class="project-rating" style="background-image: url('http://placehold.it/1920x370');">
+				<div class="container">
+					<div class="row">
+						<div class="col-xs-6 col-sm-3 text-center wow fadeInLeft" data-wow-delay="0.6s">
+          					<span class="counter">50</span>
+							<span class="title">clients</span>
+						</div>
+						<div class="col-xs-6 col-sm-3 text-center wow fadeInUp" data-wow-delay="0.6s">
+          					<span class="counter">120</span>
+							<span class="title">projects</span>
+						</div>
+						<div class="col-xs-6 col-sm-3 text-center wow fadeInUp" data-wow-delay="0.6s">
+          					<span class="counter">25</span>
+							<span class="title">brands built</span>
+						</div>
+						<div class="col-xs-6 col-sm-3 text-center wow fadeInRight" data-wow-delay="0.6s">
+          					<span class="counter">1M</span>
+							<span class="title">views generated</span>
+						</div>
+					</div>
+				</div>
+			</section>
+			<!-- Project Rating of the page end -->
+			<!-- service of the page -->
+			<section id="service" class="service-sec">
+				<div class="container">
+					<div class="row">
+						<header class="col-xs-12 text-center main-header wow fadeInUp" data-wow-delay="0.6s">
+							<h2>What We Do</h2>
+							<p>We create successful, innovative brand experiences from the initial <br>concept through full production and launch.</p>
+						</header>
+					</div>
+					<!-- service list of the page with flex alignment -->
+					<div class="service-list-flex">
+						<div class="service-row">
+							<div class="service-item wow fadeInLeft" data-wow-delay="0.6s">
+								<span class="icon service-icon service-icon-red"><i class="fas fa-book"></i></span>
+								<div class="txt-wrap">
+									<h4><a href="#">Brand Story & Identity</a></h4>
+									<p>Crafting a clear, memorable brand voice, logo, and personality that resonates with your audience.</p>
+								</div>
+							</div>
+							<div class="service-item wow fadeInUp" data-wow-delay="0.6s">
+								<span class="icon service-icon service-icon-blue"><i class="fas fa-video"></i></span>
+								<div class="txt-wrap">
+									<h4><a href="#">Ad Films & Short Films</a></h4>
+									<p>Inspiring, impactful videos that tell your story in seconds and leave a lasting impression.</p>
+								</div>
+							</div>
+							<div class="service-item wow fadeInRight" data-wow-delay="0.6s">
+								<span class="icon service-icon service-icon-pink"><i class="fas fa-share-alt"></i></span>
+								<div class="txt-wrap">
+									<h4><a href="#">Social Media Campaigns</a></h4>
+									<p>Content designed to engage, convert, and be shared across all digital platforms.</p>
+								</div>
+							</div>
+						</div>
+						<div class="service-row">
+							<div class="service-item wow fadeInLeft" data-wow-delay="0.6s">
+								<span class="icon service-icon service-icon-green"><i class="fas fa-bullhorn"></i></span>
+								<div class="txt-wrap">
+									<h4><a href="#">Political & Promotional Campaigns</a></h4>
+									<p>Powerful, persuasive visuals with authentic messaging that moves people to action.</p>
+								</div>
+							</div>
+							<div class="service-item wow fadeInUp" data-wow-delay="0.6s">
+								<span class="icon service-icon service-icon-maroon"><i class="fas fa-film"></i></span>
+								<div class="txt-wrap">
+									<h4><a href="#">Brand Films & Promotions</a></h4>
+									<p>End-to-end film production that brings your vision to life with cinematic quality.</p>
+								</div>
+							</div>
+							<div class="service-item wow fadeInRight" data-wow-delay="0.6s">
+								<span class="icon service-icon service-icon-yellow"><i class="fas fa-laptop"></i></span>
+								<div class="txt-wrap">
+									<h4><a href="#">Digital Solutions</a></h4>
+									<p>Video editing, VFX, and SEO to amplify your impact and reach the right audience.</p>
+								</div>
+							</div>
+						</div>
+					</div>
+					<!-- service list of the page end -->
+				</div>
+			</section>
+			<!-- service of the page end -->
+			<!-- process of the page -->
+			<section id="process" class="process-sec">
+				<div class="bg-darkgrey holder text-center">
+					<header class="main-header">
+						<h2>Why Choose The Kreativerse</h2>
+					</header>
+					<!-- process slider of the page -->
+					<ul class="list-unstyled process-slider">
+						<li>
+							<span class="icon-film icon-large"><i class="fas fa-video"></i></span>
+							<div class="caption text-center">
+								<span class="icon-film"><i class="fas fa-video"></i></span>
+								<h3>Complete Production</h3>
+								<p>From concept development to final cut—we handle every aspect of production in-house.</p>
+							</div>
+						</li>
+						<li>
+							<span class="icon-global icon-large"><i class="fas fa-globe"></i></span>
+							<div class="caption text-center">
+								<span class="icon-global"><i class="fas fa-globe"></i></span>
+								<h3>Cultural Edge</h3>
+								<p>Rooted in Kannada culture with global storytelling finesse that transcends boundaries.</p>
+							</div>
+						</li>
+						<li>
+							<span class="icon-graph icon-large"><i class="fas fa-chart-line"></i></span>
+							<div class="caption text-center">
+								<span class="icon-graph"><i class="fas fa-chart-line"></i></span>
+								<h3>Creative + Data</h3>
+								<p>Big ideas backed by solid strategy and measurable results.</p>
+							</div>
+						</li>
+						<li>
+							<span class="icon-clock icon-large"><i class="fas fa-clock"></i></span>
+							<div class="caption text-center">
+								<span class="icon-clock"><i class="fas fa-clock"></i></span>
+								<h3>Smooth Process</h3>
+								<p>Clear timelines, transparent communication, and seamless execution.</p>
+							</div>
+						</li>
+					</ul>
+					<!-- process slider of the page end -->
+				</div>
+			</section>
+			
+			<!-- team of the page -->
+			<section id="team" class="team-sec">
+				<div class="container">
+					<div class="row">
+						<header class="col-xs-12 text-center main-header wow fadeInUp" data-wow-delay="0.6s">
+							<h2>THE TEAM</h2>
+							<p>Our team combines creative vision with technical expertise. We're filmmakers, strategists, and digital natives united by a passion for powerful storytelling.</p>
+						</header>
+					</div>
+					<div class="row">
+						<div class="col-xs-12">
+							<!-- team col of the page -->
+							<div class="team-col wow fadeInUp" data-wow-delay="0.6s" data-member="chirag">
+								<img src="images/team-chirag.jpg" alt="Chirag R - Co-founder – Marketing Head">
+								<div class="team-caption text-center">
+									<strong class="title">Chirag R</strong>
+									<span class="skill">Co-founder – Marketing Head</span>
+								</div>
+								<div class="team-details-card" id="team-card-chirag">
+									<p class="name">Chirag R</p>
+									<p class="role">Co-founder – Marketing Head</p>
+								</div>
+							</div>
+							<!-- team col of the page end -->
+							<!-- team col of the page -->
+							<div class="team-col wow fadeInUp" data-wow-delay="0.9s" data-member="ranjith">
+								<img src="images/team-ranjith.jpg" alt="Ranjith Sethu - Co-founder – Creative Head">
+								<div class="team-caption text-center">
+									<strong class="title">Ranjith Sethu</strong>
+									<span class="skill">Co-founder – Creative Head</span>
+								</div>
+								<div class="team-details-card" id="team-card-ranjith">
+									<p class="name">Ranjith Sethu</p>
+									<p class="role">Co-founder – Creative Head</p>
+								</div>
+							</div>
+							<!-- team col of the page end -->
+							<!-- team col of the page -->
+							<div class="team-col wow fadeInUp" data-wow-delay="0.12s" data-member="darshan">
+								<img src="images/team-darshan.jpg" alt="Darshan - Co-founder – Operations Head">
+								<div class="team-caption text-center">
+									<strong class="title">Darshan</strong>
+									<span class="skill">Co-founder – Operations Head</span>
+								</div>
+								<div class="team-details-card" id="team-card-darshan">
+									<p class="name">Darshan</p>
+									<p class="role">Co-founder – Operations Head</p>
+								</div>
+							</div>
+							<!-- team col of the page end -->
+						</div>
+					</div>
+				</div>
+			</section>
+			<!-- team of the page end -->
+			<!-- testimonial section -->
+			<section class="testimonial-sec" style="background-image: url('http://placehold.it/1920x500');">
+				<div class="container">
+					<div class="row">
+						<div class="col-xs-12 text-center">
+							<blockquote class="wow fadeInUp" data-wow-delay="0.6s">
+								<q>They captured our story exactly how we imagined—only better. The Kreativerse translated our vision into a film that truly represents our brand.</q>
+								<cite>- Happy Client</cite>
+							</blockquote>
+						</div>
+					</div>
+				</div>
+			</section>
+			<!-- testimonial section end -->
+			<!-- call to action -->
+			<section class="cta-sec">
+				<div class="container">
+					<div class="row">
+						<div class="col-xs-12 text-center wow fadeInUp" data-wow-delay="0.6s">
+							<h2>Your Story Starts Here</h2>
+							<p>Let's create something unforgettable together. Reach out today to begin your brand's journey.</p>
+							<a href="#contact" class="btn btn2">Start Your Project</a>
+						</div>
+					</div>
+				</div>
+			</section>
+			<!-- call to action end -->
+			<!-- client of the page -->
+			<section id="client" class="client-sec">
+				<div class="container">
+					<div class="row">
+						<header class="col-xs-12 text-center main-header wow fadeInUp" data-wow-delay="0.6s">
+							<h2>CLIENTS</h2>
+						</header>
+					</div>
+					<div class="row">
+						<div class="col-xs-12 wow fadeInUp" data-wow-delay="0.6s">
+							<!-- client list of the page -->
+							<ul class="list-unstyled client-list">
+								<li><a href="#"><img src="images/img23.jpg" style="width: 300px; height: 100px;" alt="Rank Book"></a></li>
+								<li><a href="#"><img src="images/img24.png" alt="SOME"></a></li>
+								<li><a href="#"><img src="images/img25.png" alt="Sightsee Holidays"></a></li>
+								<li><a href="#"><img src="images/img26.png" alt="Skill Karnataka"></a></li>
+								<li><a href="#"><img src="images/img27.jpg" alt="Rebels"></a></li>
+							<ul>
+							<!-- client list of the page end -->
+						</div>
+					</div>
+				</div>
+			</section>
+			<!-- client of the page end -->
+			<!-- contact of the page -->
+			<section id="contact" class="contact-sec">
+				<div class="container">
+					<div class="row">
+						<header class="col-xs-12 text-center main-header wow fadeInUp" data-wow-delay="0.6s">
+							<h2>Contact</h2>
+							<p>Ready to start your project or have questions about our services? Get in touch with our team—we'd love to hear about your vision and how we can help bring it to life.</p>
+						</header>
+					</div>
+				</div>
+				
+				<div class="container">
+					<div class="row">
+						<div class="col-xs-12 col-sm-6">
+							<div class="contact-info wow fadeInLeft" data-wow-delay="0.6s">
+								<h5>CONTACT INFO</h5>
+								<ul class="list-unstyled address-list">
+									<li>
+										<address>Bangalore, Karnataka, India</address>
+									</li>
+									<li>
+										<i class="txt">E-mail:</i>
+										<a href="mailto:hello@thekreativerse.com">hello@thekreativerse.com</a>
+									</li>
+									<li>
+										<i class="txt">Phone:</i>
+										<a href="tel:+91">+91 </a>
+									</li>
+								
+								</ul>
+							</div>
+						</div>
+						<div class="col-xs-12 col-sm-6">
+							<div class="contact wow fadeInRight" data-wow-delay="0.6s">
+								<h5>START YOUR PROJECT</h5>
+								<form action="inc/process.php" class="contact-form" id="contact-form">
+									<fieldset>
+										<div class="form-group">
+											<input type="text" class="form-control" placeholder="Name" name="name">
+										</div>
+										<div class="form-group">
+											<input type="email" class="form-control" placeholder="E-Mail" name="email">
+										</div>
+										<div class="form-group">
+											<textarea placeholder="Tell us about your project" name="comment"></textarea>
+										</div>
+										<button type="submit" class="sub-btn btn3" id="form-submit">Send Message</button>
+									</fieldset>
+								</form>
+								<div class="done-massage">
+									<div class="holder"><strong>Thank you!</strong> We have received your message and will get back to you soon. </div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<!-- contact of the page end -->
+		</main>
+		<!-- main of the page end -->
+		<!-- footer of the page -->
+		<footer id="footer">
+			<div class="container">
+				<div class="row">
+					<div class="col-xs-12 col-sm-8">
+						<div class="copyright">
+							<p>© 2025 The Kreativerse. All Rights Reserved.</p>
+						</div>
+					</div>
+					<div class="col-xs-12 col-sm-4">
+						<!-- Social network of the page -->
+						<ul class="list-unstyled social-network">
+							<li><a href="#"><i class="fab fa-facebook"></i></a></li>
+							<li><a href="#"><i class="fab fa-twitter"></i></a></li>
+							<li><a href="#"><i class="fab fa-linkedin"></i></a></li>
+							<li><a href="#"><i class="fab fa-google-plus"></i></a></li>
+						</ul>
+						<!-- Social network of the page end -->
+					</div>
+				</div>
+			</div>
+		</footer>
+		<!-- footer of the page end -->
+		<!-- Back Top of the page -->
+	    <span id="back-top" class="fa fa-chevron-up"></span>
+	</div>
+	<!-- include jQuery -->
+	<script src="js/jquery.js"></script>
+	<!-- include jQuery -->
+	<script src="js/plugins.js"></script>
+	<!-- include jQuery -->
+	<script src="js/jquery.main.js"></script>
+	<script type="text/javascript" src="https://maps.googleapis.com/maps/api/js"></script>
+	<script>
+	(function(){
+		// Limit hero video to first 11 seconds and reset on slide change
+		var clip = document.getElementById('heroClip');
+		if(clip){
+			clip.addEventListener('timeupdate', function(){
+				if(this.currentTime > 11){ this.pause(); }
+			});
+		}
+		// If Slick is present, hook into afterChange to restart the video when slide becomes active
+		if(window.jQuery){
+			try{
+				jQuery('.main-slider').on('afterChange', function(event, slick, current){
+					if(!clip) clip = document.getElementById('heroClip');
+					if(!clip) return;
+					var $slides = jQuery(slick.$slides);
+					if($slides.eq(current).find('#heroClip').length){
+						clip.currentTime = 0;
+						clip.play();
+					}
+				});
+			}catch(e){}
+		}
+		function clearAll(){
+			var cards = document.querySelectorAll('.team-details-card');
+			for(var i=0;i<cards.length;i++){ cards[i].classList.remove('show'); }
+		}
+		var members = document.querySelectorAll('.team-sec .team-col');
+		for(var i=0;i<members.length;i++){
+			members[i].addEventListener('click', function(e){
+				var key = this.getAttribute('data-member');
+				if(!key) return;
+				var card = document.getElementById('team-card-' + key);
+				if(!card) return;
+				var isShown = card.classList.contains('show');
+				clearAll();
+				if(!isShown) { card.classList.add('show'); }
+				e.stopPropagation();
+			});
+		}
+		// click outside to close
+		document.addEventListener('click', function(e){
+			if(!e.target.closest('.team-sec')){ clearAll(); }
+		});
+	})();
+	</script>
+</body>
+</html>
